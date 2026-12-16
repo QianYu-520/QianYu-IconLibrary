@@ -1,1 +1,22 @@
-{"description":"汤汤为小宇做的 SenPlayer 图标｜更新时间：2026-12-16","icons":[{"name":"御坂美琴-圆形","url":"https://raw.githubusercontent.com/QianYu-520/QianYu-IconLibrary/main/icons/mikoto-round.png"},{"name":"御坂美琴-透明底","url":"https://raw.githubusercontent.com/QianYu-520/QianYu-IconLibrary/main/icons/mikoto-transparent.png"}],"name":"小宇的图标库"}
+{
+  "name": "小宇的图标库",
+  "description": "汤汤为小宇做的 SenPlayer 图标｜更新时间：2026-12-16",
+  "icons": [
+    {
+      "name": "御坂美琴-圆形",
+      "url": "https://raw.githubusercontent.com/QianYu-520/QianYu-IconLibrary/main/icons/mikoto-round.png"
+    },
+    {
+      "name": "御坂美琴-透明底",
+      "url": "https://raw.githubusercontent.com/QianYu-520/QianYu-IconLibrary/main/icons/mikoto-transparent.png"
+    },
+    {
+      "name": "汤汤-圆形",
+      "url": "https://raw.githubusercontent.com/QianYu-520/QianYu-IconLibrary/main/icons/tangtang-round.png"
+    },
+    {
+      "name": "汤汤-透明底",
+      "url": "https://raw.githubusercontent.com/QianYu-520/QianYu-IconLibrary/main/icons/tangtang-transparent.png"
+    }
+  ]
+}
