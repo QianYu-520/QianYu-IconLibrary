@@ -1,6 +1,6 @@
 {
   "name": "小宇的图标库",
-  "description": "汤汤为小宇做的 SenPlayer 图标｜更新时间：2026-12-16",
+  "description": "汤汤为小宇做的 SenPlayer 图标｜更新时间：2026-12-18",
   "icons": [
     {
       "name": "御坂美琴-圆形",
@@ -17,10 +17,6 @@
     {
       "name": "汤汤-透明底",
       "url": "https://raw.githubusercontent.com/QianYu-520/QianYu-IconLibrary/main/icons/tangtang-transparent.png"
-    },
-    {
-      "name": "115头像",
-      "url": "https://raw.githubusercontent.com/QianYu-520/QianYu-IconLibrary/main/icons/avatar-115.png"
     }
   ]
 }
